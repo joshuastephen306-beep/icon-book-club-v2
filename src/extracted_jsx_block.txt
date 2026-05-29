@@ -1,0 +1,216 @@
+",recapSummary:"An intense, highly historical review of Appalachian expansion. Theresa brought real historic land maps and explained how easy it was for professional surveyors to claim entire mountains and hide them via clever drafting choices.",audienceSize:147,bookPurchaseUrl:"https://amazon.com"}],nf=[{id:"test-1",authorName:"Dr. Evelyn Sterling",authorGenre:"Hard Science Fiction Author",authorBook:"The Last Horizon",avatar:"https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200",text:"Icon Book Club is the most professional and literary-focused author platform I have collaborated with. The audience was highly engaging, the production was pristine, and their outreach team was remarkably respectful. They don't just hype books; they cultivate profound literary discourse.",rating:5,featured:!0},{id:"test-2",authorName:"Clara Oswald",authorGenre:"Historical Fiction Author",authorBook:"Beyond The Silent Pages",avatar:"https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200",text:"I was hesitant when invited because many book clubs feel small or chaotic. Icon Book Club, however, is a premium media entity. They treated my research with immense respect, brought over 200 high-caliber readers to my live session, and their post-event archive page is a lifelong asset for my press kit.",rating:5,featured:!0},{id:"test-3",authorName:"Richard Thorne",authorGenre:"Espionage Novelist",authorBook:"The Forgotten Promise",avatar:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",text:"Fidelity and precision matter, both in espionage and in literary promotion. Icon Book Club delivered on every level. The RSVP flow was flawless, the host was highly prepared, and the resulting reader engagement directly pushed us into Amazon’s top-seller slots for regional thrillers.",rating:5,featured:!0},{id:"test-4",authorName:"Elena Rostova",authorGenre:"Speculative Diaspora Author",authorBook:"Chasing Distant Suns",avatar:"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200",text:"As a writer exploring heavy themes of displacement and diaspora, I rarely find spaces that capture the nuances of my prose. Icon Book Club's host had done deep research, asking questions that felt like an academic panel rather than a sales pitch. Highly elite experience.",rating:5,featured:!1},{id:"test-5",authorName:"Sarah K. Larsson",authorGenre:"Nordic Noir Bestseller",authorBook:"Echoes of Midnight",avatar:"https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200",text:"Icon Book Club provided me with a highly targeted and responsive focus of book lovers. The design of their website, the aesthetic of their marketing files, and the warmth of their staff are elite. Authors, apply immediately.",rating:5,featured:!0}],sf=[{id:"faq-1",question:"How do authors get selected for your spotlight sessions?",answer:"Authors can apply directly through our application portal, or be nominated by our editorial scouts. We focus on authors with strong, research-driven narrative hooks, highly professional manuscripts, and unique perspectives across speculative fiction, high-end thriller, and literary fiction.",category:"Application"},{id:"faq-2",question:"What is the cost for an author to participate in a spotlight session?",answer:"There is absolutely no cost for the author. Icon Book Club is funded by our luxury literary sponsors, premium readers guild, and affiliate book sales. We believe exceptional talent should be showcased purely based on literary merit.",category:"Cost & Fees"},{id:"faq-3",question:"What happens during a live dynamic spotlight event?",answer:"Events are highly polished 60-to-75 minute live virtual events hosted on our premium, custom webinar lines. It begins with a 35-minute intellectual host interview covering setting construction, prose structure and writer research. This is followed by a curated audience Q&A, and closes with a quick live reading and book purchase drive.",category:"Event Format"},{id:"faq-4",question:"How large is the expected live audience for upcoming events?",answer:"Depending on the genre and campaign size, our events attract between 120 and 250 highly attentive readers, editors, and fellow authors. We prioritize audience quality over raw numbers, ensuring every attendee is genuinely invested in raw storytelling and high-caliber books.",category:"Audience & Reach"},{id:"faq-5",question:"How does the automatic past event archive boost active trust?",answer:"Every completes event is permanently cataloged as an individual high-end recap page featuring audience statistics, discussed questions, key takeaways, and purchase CTAs. This archive acts as solid media proof that authors can share with their publishers, agents, and readers as ongoing press validation.",category:"Archive"},{id:"faq-6",question:"What technical platform setup is used for the virtual meetings?",answer:"We use high-definition Zoom Business and Google Meet Enterprise accounts with built-in noise isolation, custom branding themes, and automated standby screens to ensure the utmost professional aesthetic during the broadcast.",category:"Technical"}],C0={totalEvents:24,totalAttendees:4120,subscribersCount:8450,upcomingCount:4,pastCount:20,satisfactionRate:99.4,avgAudience:171},E0=[{name:"Literary Review Association",logo:"LRA"},{name:"Guild of Speculative Writers",logo:"GSW"},{name:"Modern Publisher Weekly",logo:"MPW"},{name:"Nordic Thriller Guild",logo:"NTG"},{name:"Independent Authors Alliance",logo:"IAA"}],Zs=[{text:"A book must be the axe for the frozen sea within us.",author:"Franz Kafka"},{text:"Whisper your truths into the ears of characters, and let them shout them to the world.",author:"Evelyn Sterling"},{text:"The blank page is not a threat; it is an open invitation to map a brand-new universe.",author:"Marcus Vance"},{text:"We read to know we are not alone; we write to prove that someone is listening.",author:"Clara Oswald"}],uf=z.createContext(void 0),M0=({children:j})=>{const[D,E]=z.useState([]),[h,M]=z.useState([]),[T,Y]=z.useState([]),[Q,_]=z.useState([]),[u,L]=z.useState([]),[U,F]=z.useState([]),[R,C]=z.useState(C0);z.useEffect(()=>{try{const J=localStorage.getItem("icon_club_events");J?E(JSON.parse(J)):(E(lf),localStorage.setItem("icon_club_events",JSON.stringify(lf)));const V=localStorage.getItem("icon_club_applicants");if(V)M(JSON.parse(V));else{const I=[{id:"app-abc-123",name:"Julian Alvarez",email:"julian@magicalrealm.es",bookTitle:"Fragments of Eternity",genre:"Magical Realism",summary:"In a city carved from marble, citizens barter with their memories to achieve creative genius.",bio:"Julian is an essayist and author who splits his time between Madrid and New York.",links:"Twitter: @julian_alvarez_writes, web: julianalvarez.org",preferredDate:"2026-07-18",coverColor:"from-slate-900 via-teal-955 to-slate-950",notes:"Looking forward to hosting a prose masterclass with your premium authors.",status:"approved",appliedAt:new Date(Date.now()-2592e5).toISOString()},{id:"app-xyz-456",name:"Charles Sterling",email:"charles@sterlingreads.net",bookTitle:"The Echo Chamber",genre:"Dystopian Sci-Fi",summary:"A society locked in soundless capsules must recreate acoustic waves using hand gestures.",bio:"Charles is a sound artist and debut sci-fi writer living in Seattle.",links:"Instagram: @charles_sounds",preferredDate:"2026-08-05",coverColor:"from-indigo-900 via-purple-950 to-neutral-950",notes:"Would love to discuss real sound science in dystopian world building!",status:"pending",appliedAt:new Date(Date.now()-864e5).toISOString()}];M(I),localStorage.setItem("icon_club_applicants",JSON.stringify(I))}const p=localStorage.getItem("icon_club_subscribers");if(p)Y(JSON.parse(p));else{const I=[{id:"sub-1",email:"editor@literarypulse.com",subscribedAt:"2026-05-10T12:00:00Z"},{id:"sub-2",email:"clara_writes_books@gmail.com",subscribedAt:"2026-05-15T15:30:00Z"},{id:"sub-3",email:"agent.reagan@ashlandrep.com",subscribedAt:"2026-05-20T09:45:00Z"},{id:"sub-4",email:"literary_liaison_99@outlook.com",subscribedAt:"2026-05-24T18:10:00Z"}];Y(I),localStorage.setItem("icon_club_subscribers",JSON.stringify(I))}const A=localStorage.getItem("icon_club_messages");if(A)_(JSON.parse(A));else{const I=[{id:"msg-1",name:"Bartholomew Press Guild",email:"press@bartholomewguild.co.uk",subject:"Potential Editorial Partnership with Icon Book Club",message:"Hello outreach team. We represent over 40 award-winning independent novelists. We have been monitoring the incredible design layout and high reader engagement of your past spotlights. We are highly interested in setting up a wholesale spotlight calendar for our Autumn launches.",sentAt:new Date(Date.now()-1728e5).toISOString()}];_(I),localStorage.setItem("icon_club_messages",JSON.stringify(I))}const B=localStorage.getItem("icon_club_testimonials");B?L(JSON.parse(B)):(L(nf),localStorage.setItem("icon_club_testimonials",JSON.stringify(nf)));const ae=localStorage.getItem("icon_club_faqs");ae?F(JSON.parse(ae)):(F(sf),localStorage.setItem("icon_club_faqs",JSON.stringify(sf)))}catch(J){console.error("Critical: Could not load initial state data from LocalStorage:",J)}},[]),z.useEffect(()=>{if(D.length>0){localStorage.setItem("icon_club_events",JSON.stringify(D));const J=D.filter(A=>A.status==="upcoming"),V=D.filter(A=>A.status==="past"),p=V.reduce((A,B)=>A+(B.audienceSize||0),0)+D.length*15;C({totalEvents:D.length,totalAttendees:p||4120,subscribersCount:8450+T.length,upcomingCount:J.length,pastCount:V.length,satisfactionRate:99.4,avgAudience:V.length>0?Math.round(V.reduce((A,B)=>A+(B.audienceSize||0),0)/V.length):171})}},[D,T.length]),z.useEffect(()=>{h.length>0&&localStorage.setItem("icon_club_applicants",JSON.stringify(h))},[h]),z.useEffect(()=>{T.length>0&&localStorage.setItem("icon_club_subscribers",JSON.stringify(T))},[T]),z.useEffect(()=>{Q.length>0&&localStorage.setItem("icon_club_messages",JSON.stringify(Q))},[Q]),z.useEffect(()=>{u.length>0&&localStorage.setItem("icon_club_testimonials",JSON.stringify(u))},[u]),z.useEffect(()=>{U.length>0&&localStorage.setItem("icon_club_faqs",JSON.stringify(U))},[U]);const Z=J=>{const V=J.title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,""),p={...J,id:"evt-"+Math.random().toString(36).substr(2,9),slug:V};E(A=>[p,...A])},_e=J=>{E(V=>V.map(p=>p.id===J.id?J:p))},Te=J=>{E(V=>V.filter(p=>p.id!==J))},Ie=(J,V,p,A,B,ae,I,m,w)=>{E(O=>O.map(H=>H.id===J?{...H,status:"past",audienceSize:V,recapSummary:p,discussionTopics:A,keyTakeaways:B,authorQuotes:ae,readerReactions:I,hostNotes:m||`Our exclusive event with ${H.authorName} was extremely engaging. We reviewed setting building tools, character trauma anchors, and narrative pacing.`,bookPurchaseUrl:w||"https://amazon.com"}:H))},Se=J=>{const V={...J,id:"app-"+Math.random().toString(36).substr(2,9),status:"pending",appliedAt:new Date().toISOString()};M(p=>[V,...p])},De=(J,V)=>{M(p=>p.map(A=>{if(A.id===J){if(V==="approved"&&A.status!=="approved"&&!D.some(ae=>ae.title.toLowerCase()===A.bookTitle.toLowerCase())){const ae=new Date;ae.setDate(ae.getDate()+30);const I=["from-slate-900 via-indigo-950 to-slate-950 text-indigo-200 border-indigo-500/20","from-zinc-900 via-stone-900 to-stone-950 text-amber-200 border-amber-500/20","from-neutral-900 via-rose-955 to-neutral-950 text-rose-200 border-rose-500/20"],m=I[Math.floor(Math.random()*I.length)];Z({title:A.bookTitle,authorName:A.name,authorBio:A.bio,authorSocials:{website:A.links},bookCoverColor:m,bookGenre:A.genre||"Speculative Fiction",bookSummary:A.summary,description:`A brand-new exclusive dialogue with bestselling spotlight applicant ${A.name} discussing their new book "${A.bookTitle}" and narrative design formulas.`,dateTime:ae.toISOString().split("T")[0]+"T19:00:00Z",durationMinutes:60,expectedAudience:"150 - 200 Registered Literary Club Authors",zoomLink:"https://zoom.us/j/111222333",googleMeetLink:"https://meet.google.com/xyz-abc-123",status:"upcoming"})}return{...A,status:V}}return A}))},W=J=>{M(V=>V.filter(p=>p.id!==J))},Ne=J=>{const V=J.trim().toLowerCase();if(!V||T.some(B=>B.email.toLowerCase()===V))return!1;const A={id:"sub-"+Math.random().toString(36).substr(2,9),email:V,subscribedAt:new Date().toISOString()};return Y(B=>[A,...B]),!0},te=J=>{Y(V=>V.filter(p=>p.id!==J))},Oe=J=>{const V={...J,id:"msg-"+Math.random().toString(36).substr(2,9),sentAt:new Date().toISOString()};_(p=>[V,...p])},pe=J=>{_(V=>V.filter(p=>p.id!==J))},We=J=>{const V={...J,id:"tst-"+Math.random().toString(36).substr(2,9)};L(p=>[V,...p])},ie=J=>{L(V=>V.filter(p=>p.id!==J))},Le=J=>{const V={...J,id:"faq-"+Math.random().toString(36).substr(2,9)};F(p=>[V,...p])},Rt=J=>{F(V=>V.filter(p=>p.id!==J))};return n.jsx(uf.Provider,{value:{events:D,applicants:h,subscribers:T,messages:Q,testimonials:u,faqs:U,stats:R,addEvent:Z,updateEvent:_e,deleteEvent:Te,completeEvent:Ie,addApplicant:Se,updateApplicantStatus:De,deleteApplicant:W,addSubscriber:Ne,deleteSubscriber:te,addMessage:Oe,deleteMessage:pe,addTestimonial:We,deleteTestimonial:ie,addFAQ:Le,deleteFAQ:Rt},children:j})},Ja=()=>{const j=z.useContext(uf);if(!j)throw new Error("useClubState must be used within a ClubStateProvider");return j};/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const _0=j=>j.replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase(),D0=j=>j.replace(/^([A-Z])|[\s-_]+(\w)/g,(D,E,h)=>h?h.toUpperCase():E.toLowerCase()),cf=j=>{const D=D0(j);return D.charAt(0).toUpperCase()+D.slice(1)},df=(...j)=>j.filter((D,E,h)=>!!D&&D.trim()!==""&&h.indexOf(D)===E).join(" ").trim(),O0=j=>{for(const D in j)if(D.startsWith("aria-")||D==="role"||D==="title")return!0};/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */var R0={xmlns:"http://www.w3.org/2000/svg",width:24,height:24,viewBox:"0 0 24 24",fill:"none",stroke:"currentColor",strokeWidth:2,strokeLinecap:"round",strokeLinejoin:"round"};/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const U0=z.forwardRef(({color:j="currentColor",size:D=24,strokeWidth:E=2,absoluteStrokeWidth:h,className:M="",children:T,iconNode:Y,...Q},_)=>z.createElement("svg",{ref:_,...R0,width:D,height:D,stroke:j,strokeWidth:h?Number(E)*24/Number(D):E,className:df("lucide",M),...!T&&!O0(Q)&&{"aria-hidden":"true"},...Q},[...Y.map(([u,L])=>z.createElement(u,L)),...Array.isArray(T)?T:[T]]));/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const se=(j,D)=>{const E=z.forwardRef(({className:h,...M},T)=>z.createElement(U0,{ref:T,iconNode:D,className:df(`lucide-${_0(cf(j))}`,`lucide-${j}`,h),...M}));return E.displayName=cf(j),E};/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const H0=[["path",{d:"m12 19-7-7 7-7",key:"1l729n"}],["path",{d:"M19 12H5",key:"x3x0zl"}]],B0=se("arrow-left",H0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const q0=[["path",{d:"m16 3 4 4-4 4",key:"1x1c3m"}],["path",{d:"M20 7H4",key:"zbl0bi"}],["path",{d:"m8 21-4-4 4-4",key:"h9nckh"}],["path",{d:"M4 17h16",key:"g4d7ey"}]],L0=se("arrow-right-left",q0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const G0=[["path",{d:"M5 12h14",key:"1ays0h"}],["path",{d:"m12 5 7 7-7 7",key:"xquz4c"}]],Y0=se("arrow-right",G0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Q0=[["path",{d:"M7 7h10v10",key:"1tivn9"}],["path",{d:"M7 17 17 7",key:"1vkiza"}]],V0=se("arrow-up-right",Q0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const X0=[["path",{d:"m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526",key:"1yiouv"}],["circle",{cx:"12",cy:"8",r:"6",key:"1vp47v"}]],zl=se("award",X0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Z0=[["path",{d:"M12 7v14",key:"1akyts"}],["path",{d:"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z",key:"ruj8y"}]],mf=se("book-open",Z0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const J0=[["path",{d:"M8 2v4",key:"1cmpym"}],["path",{d:"M16 2v4",key:"4m81vk"}],["rect",{width:"18",height:"18",x:"3",y:"4",rx:"2",key:"1hopcy"}],["path",{d:"M3 10h18",key:"8toen8"}]],Si=se("calendar",J0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const K0=[["path",{d:"m9 18 6-6-6-6",key:"mthhwq"}]],uo=se("chevron-right",K0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const W0=[["path",{d:"M21.801 10A10 10 0 1 1 17 3.335",key:"yps3ct"}],["path",{d:"m9 11 3 3L22 4",key:"1pflzl"}]],hn=se("circle-check-big",W0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const $0=[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"M8 12h8",key:"1wcyev"}],["path",{d:"M12 8v8",key:"napkw2"}]],F0=se("circle-plus",$0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const I0=[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3",key:"1u773s"}],["path",{d:"M12 17h.01",key:"p32p05"}]],P0=se("circle-question-mark",I0);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const ex=[["path",{d:"M12 6v6l4 2",key:"mmk7yg"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]],Ks=se("clock",ex);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const tx=[["path",{d:"m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z",key:"9ktpf1"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]],ax=se("compass",tx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const lx=[["path",{d:"M15 3h6v6",key:"1q9fwt"}],["path",{d:"M10 14 21 3",key:"gplh6r"}],["path",{d:"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6",key:"a6xqqp"}]],nx=se("external-link",lx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const ix=[["path",{d:"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z",key:"1rqfz7"}],["path",{d:"M14 2v4a2 2 0 0 0 2 2h4",key:"tnqrlb"}],["path",{d:"M10 9H8",key:"b1mrlr"}],["path",{d:"M16 13H8",key:"t4e002"}],["path",{d:"M16 17H8",key:"z1uh3a"}]],sx=se("file-text",ix);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const cx=[["path",{d:"M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4",key:"1slcih"}]],rx=se("flame",cx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const ox=[["path",{d:"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5",key:"mvr1a0"}]],ux=se("heart",ox);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const dx=[["rect",{width:"20",height:"20",x:"2",y:"2",rx:"5",ry:"5",key:"2e1cvw"}],["path",{d:"M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z",key:"9exkf1"}],["line",{x1:"17.5",x2:"17.51",y1:"6.5",y2:"6.5",key:"r4j83e"}]],mx=se("instagram",dx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const fx=[["rect",{width:"7",height:"9",x:"3",y:"3",rx:"1",key:"10lvy0"}],["rect",{width:"7",height:"5",x:"14",y:"3",rx:"1",key:"16une8"}],["rect",{width:"7",height:"9",x:"14",y:"12",rx:"1",key:"1hutg5"}],["rect",{width:"7",height:"5",x:"3",y:"16",rx:"1",key:"ldoo1y"}]],hx=se("layout-dashboard",fx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const xx=[["rect",{width:"18",height:"11",x:"3",y:"11",rx:"2",ry:"2",key:"1w4ew1"}],["path",{d:"M7 11V7a5 5 0 0 1 10 0v4",key:"fwvmzm"}]],rf=se("lock",xx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const px=[["path",{d:"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7",key:"132q7q"}],["rect",{x:"2",y:"4",width:"20",height:"16",rx:"2",key:"izxlao"}]],Js=se("mail",px);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const gx=[["path",{d:"M4 5h16",key:"1tepv9"}],["path",{d:"M4 12h16",key:"1lakjw"}],["path",{d:"M4 19h16",key:"1djgab"}]],bx=se("menu",gx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const yx=[["path",{d:"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z",key:"18887p"}]],vx=se("message-square",yx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const jx=[["path",{d:"M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z",key:"rib7q0"}],["path",{d:"M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z",key:"1ymkrd"}]],Nx=se("quote",jx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const zx=[["path",{d:"m21 21-4.34-4.34",key:"14j7rj"}],["circle",{cx:"11",cy:"11",r:"8",key:"4ej97u"}]],ff=se("search",zx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Sx=[["path",{d:"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z",key:"1ffxy3"}],["path",{d:"m21.854 2.147-10.94 10.939",key:"12cjpa"}]],hf=se("send",Sx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const wx=[["path",{d:"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915",key:"1i5ecw"}],["circle",{cx:"12",cy:"12",r:"3",key:"1v7zrd"}]],kx=se("settings",wx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Ax=[["path",{d:"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",key:"oel41y"}],["path",{d:"M12 8v4",key:"1got3b"}],["path",{d:"M12 16h.01",key:"1drbdi"}]],xf=se("shield-alert",Ax);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Tx=[["path",{d:"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",key:"oel41y"}],["path",{d:"m9 12 2 2 4-4",key:"dzmm74"}]],pf=se("shield-check",Tx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Cx=[["path",{d:"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",key:"oel41y"}]],fo=se("shield",Cx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Ex=[["path",{d:"M10 5H3",key:"1qgfaw"}],["path",{d:"M12 19H3",key:"yhmn1j"}],["path",{d:"M14 3v4",key:"1sua03"}],["path",{d:"M16 17v4",key:"1q0r14"}],["path",{d:"M21 12h-9",key:"1o4lsq"}],["path",{d:"M21 19h-5",key:"1rlt1p"}],["path",{d:"M21 5h-7",key:"1oszz2"}],["path",{d:"M8 10v4",key:"tgpxqk"}],["path",{d:"M8 12H3",key:"a7s4jb"}]],Mx=se("sliders-horizontal",Ex);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const _x=[["path",{d:"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z",key:"1s2grr"}],["path",{d:"M20 2v4",key:"1rf3ol"}],["path",{d:"M22 4h-4",key:"gwowj6"}],["circle",{cx:"4",cy:"20",r:"2",key:"6kqj1y"}]],Dx=se("sparkles",_x);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Ox=[["path",{d:"M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",key:"1m0v6g"}],["path",{d:"M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z",key:"ohrbg2"}]],of=se("square-pen",Ox);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Rx=[["path",{d:"M10 11v6",key:"nco0om"}],["path",{d:"M14 11v6",key:"outv1u"}],["path",{d:"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6",key:"miytrc"}],["path",{d:"M3 6h18",key:"d0wm0j"}],["path",{d:"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2",key:"e791ji"}]],mo=se("trash-2",Rx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Ux=[["path",{d:"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3",key:"wmoenq"}],["path",{d:"M12 9v4",key:"juzpu7"}],["path",{d:"M12 17h.01",key:"p32p05"}]],Hx=se("triangle-alert",Ux);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Bx=[["path",{d:"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2",key:"1yyitq"}],["path",{d:"M16 3.128a4 4 0 0 1 0 7.744",key:"16gr8j"}],["path",{d:"M22 21v-2a4 4 0 0 0-3-3.87",key:"kshegd"}],["circle",{cx:"9",cy:"7",r:"4",key:"nufk8"}]],Ws=se("users",Bx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const qx=[["path",{d:"m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5",key:"ftymec"}],["rect",{x:"2",y:"6",width:"14",height:"12",rx:"2",key:"158x01"}]],Lx=se("video",qx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Gx=[["path",{d:"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z",key:"uqj9uw"}],["path",{d:"M16 9a5 5 0 0 1 0 6",key:"1q6k2b"}],["path",{d:"M19.364 18.364a9 9 0 0 0 0-12.728",key:"ijwkga"}]],Yx=se("volume-2",Gx);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const Qx=[["path",{d:"M18 6 6 18",key:"1bl5f8"}],["path",{d:"m6 6 12 12",key:"d8bk6v"}]],Vx=se("x",Qx),Xx=({currentHash:j,onNavigate:D})=>{const[E,h]=z.useState(!1),[M,T]=z.useState(!1);z.useEffect(()=>{const u=()=>{T(window.scrollY>10)};return window.addEventListener("scroll",u),()=>window.removeEventListener("scroll",u)},[]);const Y=[{name:"Spotlight Home",hash:"#/"},{name:"Upcoming Lineup",hash:"#/events"},{name:"Spotlight Archive",hash:"#/archive"},{name:"The Club Story",hash:"#/about"},{name:"Corporate Contact",hash:"#/contact"}],Q=u=>{D(u),h(!1)},_=u=>u==="#/"?j==="#/"||j==="":j.startsWith(u);return n.jsxs("nav",{className:`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${M?"bg-gray-950/80 backdrop-blur-md border-b border-white/5 py-4 shadow-lg":"bg-transparent py-6"}`,id:"main-navigation",children:[n.jsx("div",{className:"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",children:n.jsxs("div",{className:"flex justify-between items-center h-10",children:[n.jsxs("div",{onClick:()=>Q("#/"),className:"flex items-center space-x-2.5 cursor-pointer group",children:[n.jsx("div",{className:"w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center group-hover:border-amber-500/60 transition-colors",children:n.jsx(zl,{className:"w-5 h-5 text-amber-500 group-hover:rotate-6 transition-transform"})}),n.jsxs("div",{children:[n.jsxs("div",{className:"flex items-center",children:[n.jsx("span",{className:"font-display text-lg font-bold tracking-tight text-white uppercase sm:text-xl",children:"Icon"}),n.jsx("span",{className:"font-serif italic text-lg text-amber-500 ml-1",children:"Book Club"})]}),n.jsx("p",{className:"text-[9px] font-mono tracking-widest text-zinc-400 uppercase leading-none mt-0.5",children:"Premium Author Spotlight"})]})]}),n.jsx("div",{className:"hidden md:flex items-center space-x-8",children:Y.map(u=>n.jsx("button",{onClick:()=>Q(u.hash),className:`text-xs uppercase tracking-widest font-mono font-medium transition-colors hover:text-amber-400 ${_(u.hash)?"text-amber-500":"text-zinc-300"}`,children:u.name},u.hash))}),n.jsx("div",{className:"hidden md:flex items-center space-x-4",children:n.jsx("button",{onClick:()=>Q("#/apply"),className:"px-5 py-2.5 bg-gradient-to-r from-amber-600 to-amber-500 text-gray-950 font-display text-xs font-semibold uppercase tracking-wider rounded-[10px] border border-transparent hover:shadow-lg hover:shadow-amber-500/10 hover:brightness-110 active:scale-[0.98] transition-all",children:"Apply for Spotlight"})}),n.jsx("div",{className:"flex md:hidden items-center",children:n.jsx("button",{onClick:()=>h(!E),className:"text-zinc-400 hover:text-white focus:outline-none",children:E?n.jsx(Vx,{className:"w-6 h-6"}):n.jsx(bx,{className:"w-6 h-6"})})})]})}),E&&n.jsxs("div",{className:"md:hidden animate-fade-in absolute top-[72px] left-0 w-full bg-gray-950/95 border-b border-zinc-850 p-6 flex flex-col space-y-4",children:[Y.map(u=>n.jsx("button",{onClick:()=>Q(u.hash),className:`text-left text-sm uppercase tracking-wider font-mono py-2 ${_(u.hash)?"text-amber-400 font-semibold":"text-zinc-300"}`,children:u.name},u.hash)),n.jsx("div",{className:"border-t border-zinc-850 pt-4 flex flex-col space-y-3",children:n.jsx("button",{onClick:()=>Q("#/apply"),className:"w-full text-center py-3 bg-amber-500 hover:bg-amber-600 text-gray-950 font-display text-sm font-semibold uppercase tracking-wider rounded transition-colors",children:"Apply for Spotlight"})})]})]})},Zx=({onNavigate:j})=>{const{addSubscriber:D}=Ja(),[E,h]=z.useState(""),[M,T]=z.useState("idle"),[Y,Q]=z.useState(0),[_,u]=z.useState(()=>localStorage.getItem("icon_club_instagram_url")||"https://instagram.com"),[L,U]=z.useState(()=>localStorage.getItem("icon_club_contact_email")||"events@iconbookclub.com");z.useEffect(()=>{const C=()=>{u(localStorage.getItem("icon_club_instagram_url")||"https://instagram.com"),U(localStorage.getItem("icon_club_contact_email")||"events@iconbookclub.com")};window.addEventListener("storage",C);const Z=setInterval(C,1e3);return()=>{window.removeEventListener("storage",C),clearInterval(Z)}},[]);const F=()=>{Q(Z=>{const _e=Z+1;return _e>=5?(j("#/admin"),0):_e});const C=setTimeout(()=>Q(0),3e3);return()=>clearTimeout(C)},R=C=>{if(C.preventDefault(),!E.trim())return;D(E)?(T("success"),h(""),setTimeout(()=>T("idle"),5e3)):(T("error"),setTimeout(()=>T("idle"),3e3))};return n.jsx("footer",{className:"bg-zinc-950 border-t border-zinc-900 pt-16 pb-12",id:"site-footer",children:n.jsxs("div",{className:"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",children:[n.jsxs("div",{className:"grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-8 mb-12",children:[n.jsxs("div",{className:"md:col-span-5 flex flex-col space-y-4",children:[n.jsxs("div",{onClick:F,className:"flex items-center space-x-2.5 cursor-default select-none group",title:"Icon Book Club Platform",children:[n.jsx("div",{className:"w-8 h-8 rounded bg-amber-500/10 border border-amber-500/20 flex items-center justify-center group-hover:border-amber-500/40 transition-colors",children:n.jsx(zl,{className:"w-4 h-4 text-amber-500 group-hover:scale-110 transition-transform"})}),n.jsxs("div",{className:"flex items-center",children:[n.jsx("span",{className:"font-display text-lg font-bold tracking-tight text-white uppercase group-hover:text-amber-400 transition-colors",children:"Icon"}),n.jsx("span",{className:"font-serif italic text-lg text-amber-500 ml-1",children:"Book Club"})]})]}),n.jsx("p",{className:"text-sm font-sans text-zinc-400 max-w-sm leading-relaxed",children:"We operate an invitation-only premium media platform highlighting extraordinary authors, literary setting designs, and rigorous creative prose research across international speculative and fictional genres."}),n.jsxs("div",{className:"pt-2 flex items-center space-x-2.5",children:[n.jsx("span",{className:"w-2 h-2 rounded-full bg-emerald-500 animate-pulse"}),n.jsx("span",{className:"text-[11px] font-mono uppercase tracking-widest text-zinc-500",children:"LITERARY MEDIA ACCREDITED • 2026"})]})]}),n.jsxs("div",{className:"md:col-span-3 grid grid-cols-2 gap-4",children:[n.jsxs("div",{children:[n.jsx("h4",{className:"text-[10px] font-mono uppercase tracking-widest text-zinc-500 mb-4",children:"Explore"}),n.jsxs("ul",{className:"space-y-2.5",children:[n.jsx("li",{children:n.jsx("button",{onClick:()=>j("#/"),className:"text-xs text-zinc-400 hover:text-amber-400 transition-colors",children:"Home"})}),n.jsx("li",{children:n.jsx("button",{onClick:()=>j("#/events"),className:"text-xs text-zinc-400 hover:text-amber-400 transition-colors",children:"Live Event Calendar"})}),n.jsx("li",{children:n.jsx("button",{onClick:()=>j("#/archive"),className:"text-xs text-zinc-400 hover:text-amber-400 transition-colors",children:"Past Recap Library"})}),n.jsx("li",{children:n.jsx("button",{onClick:()=>j("#/about"),className:"text-xs text-zinc-400 hover:text-amber-400 transition-colors",children:"Our Mission Values"})})]})]}),n.jsxs("div",{children:[n.jsx("h4",{className:"text-[10px] font-mono uppercase tracking-widest text-zinc-500 mb-4",children:"Resources"}),n.jsxs("ul",{className:"space-y-2.5",children:[n.jsx("li",{children:n.jsx("button",{onClick:()=>j("#/apply"),className:"text-xs text-zinc-400 hover:text-amber-400 font-medium text-amber-500/80 transition-colors",children:"Apply for Spotlight"})}),n.jsx("li",{children:n.jsx("button",{onClick:()=>j("#/contact"),className:"text-xs text-zinc-400 hover:text-amber-400 transition-colors",children:"Reach Out"})})]})]})]}),n.jsxs("div",{className:"md:col-span-4 flex flex-col space-y-4",children:[n.jsx("h4",{className:"text-[10px] font-mono uppercase tracking-widest text-zinc-500",children:"The Reader & Author Guild"}),n.jsx("p",{className:"text-xs text-zinc-400 leading-relaxed max-w-sm",children:"Subscribe to the private bulletin. Receive invitations to restricted-attendance virtual salons and new author application schedules."}),n.jsxs("form",{onSubmit:R,className:"relative max-w-sm",children:[n.jsx("input",{type:"email",required:!0,placeholder:"Enter your professional email...",value:E,onChange:C=>h(C.target.value),className:"w-full px-4 py-3 bg-zinc-900 border border-zinc-800 rounded text-xs text-white placeholder-zinc-500 focus:outline-none focus:ring-1 focus:ring-amber-500/40 focus:border-amber-500/40"}),n.jsx("button",{type:"submit",className:"absolute right-1 top-1 h-[34px] px-3 bg-gradient-to-r from-amber-600 to-amber-500 rounded text-gray-950 font-semibold uppercase text-[10px] tracking-wide hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center",children:n.jsx(Y0,{className:"w-3.5 h-3.5"})})]}),M==="success"&&n.jsx("p",{className:"text-[11px] text-emerald-400 font-mono",children:"✓ Successfully subscribed to the Guild bulletin."}),M==="error"&&n.jsx("p",{className:"text-[11px] text-zinc-500 font-mono",children:"ℹ Email already exists in our subscriber roll."})]})]}),n.jsxs("div",{className:"border-t border-zinc-900 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-zinc-500 text-[11px]",children:[n.jsxs("div",{onClick:F,className:"flex flex-col md:flex-row items-center md:space-x-4 space-y-1 md:space-y-0 text-center md:text-left cursor-default select-none group",title:"Scholarly Collective",children:[n.jsx("span",{className:"group-hover:text-zinc-400 transition-colors",children:"© 2026 Icon Book Club platform. All rights administered."}),n.jsx("span",{className:"hidden md:inline text-zinc-800",children:"•"}),n.jsx("span",{className:"group-hover:text-amber-500/80 transition-colors",children:"A Premium Literary Collective."})]}),n.jsxs("div",{className:"flex space-x-6",children:[n.jsxs("a",{href:`mailto:${L}`,
