@@ -154,10 +154,10 @@ export default function ApplyView() {
       {/* Header (Original style) */}
       <div className="text-center max-w-3xl mx-auto mb-16 pt-8">
         <span className="eyebrow">Invitation & Application</span>
-        <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-tight mt-1">
+        <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--navy)] tracking-tight leading-tight mt-1">
           Apply for a Spotlight Session
         </h1>
-        <p className="text-zinc-400 text-sm mt-4 leading-relaxed max-w-2xl mx-auto">
+        <p className="text-[var(--text-2)] text-sm mt-4 leading-relaxed max-w-2xl mx-auto">
           We invite premium traditionally and independently published authors who wish to present their creative research and book core mechanics. Review our process and submit your manuscript prospectus.
         </p>
       </div>
@@ -168,8 +168,8 @@ export default function ApplyView() {
         <div className="lg:col-span-4 lg:col-span-5 space-y-8 lg:sticky lg:top-28">
           
           {/* Dynamic Cover Preview block */}
-          <div className="glass-panel rounded-xl p-6 border border-zinc-900 space-y-4 flex flex-col items-center">
-            <h4 className="text-[10px] font-mono text-zinc-500 uppercase tracking-widest text-center">
+          <div className="glass-panel rounded-xl p-6 border border-[var(--border)] space-y-4 flex flex-col items-center">
+            <h4 className="text-[10px] font-mono text-[var(--text-3)] uppercase tracking-widest text-center">
               Dynamic Live Cover Mockup
             </h4>
             
@@ -184,7 +184,7 @@ export default function ApplyView() {
               />
             </div>
             
-            <p className="text-[10px] font-mono text-zinc-400 max-w-xs text-center leading-relaxed">
+            <p className="text-[10px] font-mono text-[var(--text-2)] max-w-xs text-center leading-relaxed">
               If approved, our design director will configure a premium hardcover vector identical to this layout for your private spotlight page.
             </p>
           </div>
@@ -192,7 +192,7 @@ export default function ApplyView() {
           {/* Guidelines block */}
           <div style={{display:"flex",flexDirection:"column",gap:16}}>
             <h3 style={{fontFamily:"var(--font-serif)",fontSize:18,fontWeight:700,color:"var(--text)",display:"flex",alignItems:"center",gap:8,margin:0}}>
-              <Award className="w-5 h-5 text-amber-500" />
+              <Award className="w-5 h-5 text-[var(--gold)]" />
               <span>Spotlight Selection Guidelines</span>
             </h3>
             
@@ -381,7 +381,7 @@ export default function ApplyView() {
                       className={`h-[96px] border border-dashed rounded flex flex-col items-center justify-center p-2 text-center cursor-pointer transition-all ${
                         isDragging 
                           ? 'border-amber-500 bg-amber-500/5' 
-                          : 'border-zinc-900 bg-zinc-950 hover:border-zinc-800'
+                          : 'border-[var(--border)] bg-[var(--bg-section)] hover:border-[var(--border)]'
                       }`}
                       id="file-dropzone"
                     >
@@ -399,17 +399,17 @@ export default function ApplyView() {
                       
                       {!uploadedFile ? (
                         <div className="space-y-0.5">
-                          <Upload className="w-3.5 h-3.5 text-zinc-500 mx-auto" />
-                          <p className="text-[9px] text-zinc-400 font-mono font-bold">File Upload</p>
-                          <p className="text-[8px] text-zinc-600 font-mono">PDF, EPUB to 15MB</p>
+                          <Upload className="w-3.5 h-3.5 text-[var(--text-3)] mx-auto" />
+                          <p className="text-[9px] text-[var(--text-2)] font-mono font-bold">File Upload</p>
+                          <p className="text-[8px] text-[var(--text-3)] font-mono">PDF, EPUB to 15MB</p>
                         </div>
                       ) : (
                         <div className="w-full space-y-0.5 px-1">
-                          <FileText className={`w-3.5 h-3.5 mx-auto ${isUploading ? 'text-amber-500 animate-spin' : 'text-emerald-500'}`} />
-                          <p className="text-[9px] text-zinc-300 truncate max-w-[85px] mx-auto leading-none">
+                          <FileText className={`w-3.5 h-3.5 mx-auto ${isUploading ? 'text-[var(--gold)] animate-spin' : 'text-emerald-500'}`} />
+                          <p className="text-[9px] text-[var(--text-2)] truncate max-w-[85px] mx-auto leading-none">
                             {uploadedFile.name}
                           </p>
-                          <p className="text-[8px] text-zinc-500 leading-none">
+                          <p className="text-[8px] text-[var(--text-3)] leading-none">
                             {isUploading ? `${uploadProgress}%` : formatFileSize(uploadedFile.size)}
                           </p>
                         </div>

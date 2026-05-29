@@ -162,19 +162,29 @@ export default function CmsDashboard() {
 
   const handleCustomImageUpload = (e: React.ChangeEvent<HTMLInputElement>, isEditingMode = false) => {
     const file = e.target.files?.[0];
-    if (file) {
-      const reader = new FileReader();
-      reader.onloadend = () => {
-        if (typeof reader.result === 'string') {
-          if (isEditingMode) {
-            setEditCoverGrad(reader.result);
-          } else {
-            setNewCoverGrad(reader.result);
-          }
-        }
-      };
-      reader.readAsDataURL(file);
-    }
+    if (!file) return;
+
+    // Compress image to max 800px wide, quality 0.82 to keep localStorage happy
+    const img = new Image();
+    const objectUrl = URL.createObjectURL(file);
+    img.onload = () => {
+      const MAX = 800;
+      const canvas = document.createElement('canvas');
+      const ratio = Math.min(1, MAX / img.width);
+      canvas.width = Math.round(img.width * ratio);
+      canvas.height = Math.round(img.height * ratio);
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      const compressed = canvas.toDataURL('image/jpeg', 0.82);
+      URL.revokeObjectURL(objectUrl);
+      if (isEditingMode) {
+        setEditCoverGrad(compressed);
+      } else {
+        setNewCoverGrad(compressed);
+      }
+    };
+    img.src = objectUrl;
   };
 
   const handleCreateEventSubmit = async (e: React.FormEvent) => {

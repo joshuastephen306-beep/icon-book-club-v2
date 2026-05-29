@@ -80,7 +80,7 @@ export default function ArchiveView({ onNavigate }: ArchiveViewProps) {
               <div key={evt.id} onClick={() => onNavigate(`#/events/${evt.slug}`)} className="card card-hover" style={{ padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'space-between', cursor: 'pointer' }}>
                 <div>
                   <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 16 }}>
-                    <BookCover title={evt.title} authorName={evt.authorName} genre={evt.bookGenre} coverGrad={evt.bookCoverColor} size="md" />
+                    <BookCover title={evt.title} authorName={evt.authorName} genre={evt.bookGenre} coverGrad={evt.bookCoverColor} size="lg" />
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
                     <span style={{ fontSize: 10, color: 'var(--gold)', fontFamily: 'var(--font-mono)', textTransform: 'uppercase', letterSpacing: '0.07em', fontWeight: 500 }}>{evt.bookGenre.split(" / ")[0]}</span>

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -8,22 +8,24 @@
   --font-mono: "DM Mono", monospace;
 }
 
-/* ── Design Tokens ─────────────────────────────────────────── */
 :root {
-  --bg:        #0f0d0b;
-  --bg-card:   #181511;
-  --bg-raised: #1f1c18;
-  --bg-input:  #141210;
-  --border:    rgba(255,255,255,0.07);
-  --border-md: rgba(255,255,255,0.11);
-  --border-gold: rgba(194,150,54,0.28);
-  --gold:      #c29636;
-  --gold-lt:   #d8af58;
-  --gold-dim:  rgba(194,150,54,0.15);
-  --text:      #ece6d8;
-  --text-2:    #8a8075;
-  --text-3:    #504a44;
-  --radius:    10px;
+  --bg:          #f7f6f3;
+  --bg-white:    #ffffff;
+  --bg-section:  #f0ede7;
+  --navy:        #1a1f3d;
+  --navy-light:  #2d3561;
+  --gold:        #c9a440;
+  --gold-lt:     #e0b84e;
+  --gold-dim:    rgba(201,164,64,0.12);
+  --gold-border: rgba(201,164,64,0.35);
+  --text:        #1a1f3d;
+  --text-2:      #4a4a6a;
+  --text-3:      #8a8aaa;
+  --border:      #e2dfd8;
+  --border-dark: #cccac3;
+  --radius:      10px;
+  --shadow:      0 2px 12px rgba(26,31,61,0.08), 0 1px 3px rgba(26,31,61,0.05);
+  --shadow-hover: 0 8px 32px rgba(26,31,61,0.14), 0 2px 8px rgba(26,31,61,0.07);
 }
 
 @layer base {
@@ -37,153 +39,111 @@
   }
 }
 
-/* ── Cards ──────────────────────────────────────────────────── */
+/* ── Cards ── */
 .card {
-  background: var(--bg-card);
+  background: var(--bg-white);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  box-shadow: 0 1px 4px rgba(0,0,0,0.5), 0 4px 16px rgba(0,0,0,0.25);
-  transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+  box-shadow: var(--shadow);
+  transition: box-shadow 0.22s ease, transform 0.22s ease, border-color 0.22s ease;
 }
-
 .card-hover:hover {
-  border-color: var(--border-gold);
-  box-shadow: 0 4px 24px rgba(0,0,0,0.55), 0 0 0 1px rgba(194,150,54,0.12);
-  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-3px);
+  border-color: var(--border-dark);
   cursor: pointer;
 }
 
-/* keep old class working */
-.glass-panel { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); }
-.glass-panel-hover:hover { border-color: var(--border-gold); transform: translateY(-2px); box-shadow: 0 6px 24px rgba(0,0,0,0.5); }
-.gilded-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); transition: all 0.22s ease; }
-.gilded-card:hover { border-color: var(--border-gold); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.5); }
+/* keep glass-panel working */
+.glass-panel { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+.glass-panel-hover:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+.gilded-card { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: all 0.22s ease; }
+.gilded-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); border-color: var(--gold-border); }
 
-/* ── Buttons ─────────────────────────────────────────────────── */
+/* ── Buttons ── */
 .btn-primary {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  background: var(--gold);
-  color: #0f0d0b;
-  font-weight: 600;
-  font-size: 13px;
-  letter-spacing: 0.01em;
-  padding: 11px 24px;
-  border-radius: 8px;
-  border: none;
-  cursor: pointer;
-  transition: background 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 600; font-size: 13px; letter-spacing: 0.01em;
+  padding: 11px 24px; border-radius: 8px; border: none; cursor: pointer;
+  transition: background 0.18s, box-shadow 0.18s, transform 0.18s;
 }
-.btn-primary:hover {
-  background: var(--gold-lt);
-  box-shadow: 0 4px 16px rgba(194,150,54,0.35);
-  transform: translateY(-1px);
+.btn-primary:hover { background: var(--navy-light); box-shadow: 0 4px 16px rgba(26,31,61,0.25); transform: translateY(-1px); }
+
+.btn-gold {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  background: var(--gold); color: var(--navy);
+  font-weight: 700; font-size: 13px; padding: 11px 24px;
+  border-radius: 8px; border: none; cursor: pointer;
+  transition: background 0.18s, box-shadow 0.18s, transform 0.18s;
 }
+.btn-gold:hover { background: var(--gold-lt); box-shadow: 0 4px 16px rgba(201,164,64,0.4); transform: translateY(-1px); }
+
+.btn-outline {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  background: transparent; color: var(--navy);
+  font-weight: 500; font-size: 13px; padding: 10px 22px;
+  border-radius: 8px; border: 1.5px solid var(--navy); cursor: pointer;
+  transition: all 0.18s;
+}
+.btn-outline:hover { background: var(--navy); color: #fff; }
 
 .btn-secondary {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  background: transparent;
-  color: var(--text);
-  font-size: 13px;
-  font-weight: 500;
-  padding: 11px 24px;
-  border-radius: 8px;
-  border: 1px solid var(--border-md);
-  cursor: pointer;
-  transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
+  background: transparent; color: var(--text-2); font-weight: 500; font-size: 13px;
+  padding: 10px 22px; border-radius: 8px; border: 1.5px solid var(--border-dark); cursor: pointer;
+  transition: all 0.18s;
 }
-.btn-secondary:hover {
-  border-color: var(--border-gold);
-  color: var(--gold-lt);
-  background: var(--gold-dim);
-}
+.btn-secondary:hover { border-color: var(--navy); color: var(--navy); }
 
-/* ── Form Fields ─────────────────────────────────────────────── */
+/* ── Form fields ── */
 .field {
-  width: 100%;
-  background: var(--bg-input);
-  border: 1px solid var(--border-md);
-  border-radius: 8px;
-  padding: 10px 14px;
-  color: var(--text);
-  font-size: 13px;
-  font-family: var(--font-sans);
-  transition: border-color 0.18s ease, box-shadow 0.18s ease;
-  outline: none;
+  width: 100%; background: var(--bg-white);
+  border: 1.5px solid var(--border); border-radius: 8px;
+  padding: 10px 14px; color: var(--text); font-size: 13px;
+  font-family: var(--font-sans); outline: none;
+  transition: border-color 0.18s, box-shadow 0.18s;
 }
-.field:focus {
-  border-color: rgba(194,150,54,0.45);
-  box-shadow: 0 0 0 3px rgba(194,150,54,0.1);
-}
+.field:focus { border-color: var(--navy); box-shadow: 0 0 0 3px rgba(26,31,61,0.08); }
 .field::placeholder { color: var(--text-3); }
 
-/* ── Labels ──────────────────────────────────────────────────── */
-.label {
-  display: block;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-2);
-  margin-bottom: 6px;
-}
+/* ── Labels ── */
+.label { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-2); margin-bottom: 6px; }
+.eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); font-family: var(--font-mono); }
 
-/* ── Eyebrow / section label ─────────────────────────────────── */
-.eyebrow {
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--gold);
-  font-family: var(--font-mono);
-}
+/* ── Badges ── */
+.badge { display: inline-flex; align-items: center; gap: 5px; font-size: 10px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; padding: 3px 10px; border-radius: 20px; border: 1px solid; }
+.badge-navy { color: var(--navy); border-color: rgba(26,31,61,0.25); background: rgba(26,31,61,0.07); }
+.badge-gold { color: #8a6800; border-color: rgba(201,164,64,0.4); background: rgba(201,164,64,0.12); }
+.badge-green { color: #166534; border-color: rgba(22,101,52,0.3); background: rgba(22,101,52,0.08); }
+.badge-neutral { color: var(--text-2); border-color: var(--border-dark); background: var(--bg-section); }
 
-/* ── Badge ───────────────────────────────────────────────────── */
-.badge {
-  display: inline-flex; align-items: center; gap: 5px;
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  padding: 3px 10px;
-  border-radius: 20px;
-  border: 1px solid;
-}
-.badge-gold { color: var(--gold-lt); border-color: rgba(194,150,54,0.35); background: rgba(194,150,54,0.1); }
-.badge-neutral { color: var(--text-2); border-color: var(--border-md); background: var(--bg-raised); }
-.badge-green { color: #4ade80; border-color: rgba(74,222,128,0.3); background: rgba(74,222,128,0.08); }
-
-/* ── Divider ─────────────────────────────────────────────────── */
+/* ── Section divider ── */
 .divider { border-top: 1px solid var(--border); }
 
-/* ── Gold text shimmer (kept for hero) ───────────────────────── */
-@keyframes shimmer {
-  0% { background-position: -200% center; }
-  100% { background-position: 200% center; }
-}
+/* ── Hero gradient overlay ── */
+.hero-overlay { background: linear-gradient(135deg, rgba(26,31,61,0.92) 0%, rgba(26,31,61,0.7) 60%, rgba(26,31,61,0.3) 100%); }
+
+/* ── Book cover shadow ── */
+.book-shadow { box-shadow: 6px 6px 20px rgba(26,31,61,0.25), 2px 2px 6px rgba(26,31,61,0.15); }
+
+/* ── Animations ── */
+@keyframes fadeIn { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+.animate-fade-in { animation: fadeIn 0.45s ease forwards; }
+@keyframes bounceSlow { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+.animate-bounce-slow { animation: bounceSlow 4s ease-in-out infinite; }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-dark); border-radius: 3px; }
+
+/* ── Gold shimmer for hero text ── */
+@keyframes shimmer { 0%{background-position:-200% center} 100%{background-position:200% center} }
 .gold-text-shimmer {
   background: linear-gradient(90deg, var(--gold) 0%, var(--gold-lt) 40%, var(--gold) 100%);
   background-size: 200% auto;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
   animation: shimmer 4s linear infinite;
 }
-
-/* ── Slow bounce for hero floating card ──────────────────────── */
-@keyframes bounceSlow {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-6px); }
-}
-.animate-bounce-slow { animation: bounceSlow 4s ease-in-out infinite; }
-
-/* ── Fade in ─────────────────────────────────────────────────── */
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.animate-fade-in { animation: fadeIn 0.45s ease forwards; }
-
-/* ── Scrollbar ───────────────────────────────────────────────── */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: var(--bg); }
-::-webkit-scrollbar-thumb { background: var(--bg-raised); border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: var(--text-3); }
